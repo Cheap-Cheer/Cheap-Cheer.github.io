@@ -427,10 +427,19 @@
       "title": "分手的决心",
       "tmdbId": 705996,
       "date": "2026-12-16",
-      "rating": 2,
+      "rating": 3,
       "review": "没意思。",
       "doubanId": "35073886",
       "releaseYear": 2022
+    },
+    {
+      "title": "谍影重重",
+      "tmdbId": 2501,
+      "date": "2026-12-17",
+      "rating": 5,
+      "review": "精彩。",
+      "doubanId": "1304102",
+      "releaseYear": 2002
     }
   ]
 }
