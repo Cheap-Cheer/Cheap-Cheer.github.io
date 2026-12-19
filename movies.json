@@ -440,6 +440,15 @@
       "review": "精彩。",
       "doubanId": "1304102",
       "releaseYear": 2002
+    },
+    {
+      "title": "V字仇杀队",
+      "tmdbId": 752,
+      "date": "2026-12-19",
+      "rating": 4,
+      "review": "质感不错",
+      "doubanId": "1309046",
+      "releaseYear": 2006
     }
   ]
 }
