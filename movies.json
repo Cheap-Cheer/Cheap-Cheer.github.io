@@ -449,6 +449,15 @@
       "review": "质感不错",
       "doubanId": "1309046",
       "releaseYear": 2006
+    },
+    {
+      "title": "香水",
+      "tmdbId": 1427,
+      "date": "2026-12-20",
+      "rating": 5,
+      "review": "把“爱”这种美好的情感，拍得如此毛骨悚然。",
+      "doubanId": "1760622",
+      "releaseYear": 2006
     }
   ]
 }
