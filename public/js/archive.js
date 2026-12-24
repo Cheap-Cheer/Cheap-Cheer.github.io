@@ -121,7 +121,7 @@ function renderGroups(groups) {
     const heading = element("h3");
     const time = element("time", "", String(year));
     time.dateTime = String(year);
-    heading.append(time);
+    heading.append(time, `（${titles.length}）`);
     const names = element("ul");
     for (const item of titles) {
       const row = element("li");
