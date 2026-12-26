@@ -494,6 +494,15 @@
       "review": "GPT推荐的圣诞电影之一，还不错。",
       "doubanId": "1310177",
       "releaseYear": 2003
+    },
+    {
+      "title": "X战警：第一战",
+      "tmdbId": 49538,
+      "date": "2026-12-26",
+      "rating": 3,
+      "review": "完全不如逆转未来。",
+      "doubanId": "3168089",
+      "releaseYear": 2011
     }
   ]
 }
